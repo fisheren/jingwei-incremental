@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/material_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/materials/mat_boulder.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"boulder"
+display_name = "西山巨岩"
+description = "厚重的发鸠山青岩，入海激起千层浪。"
+sprite_texture = ExtResource("2_tex")
+base_fill_amount = 14.0
+willpower_per_fill = 1.5
+unlock_cost = 260.0
+sort_order = 3

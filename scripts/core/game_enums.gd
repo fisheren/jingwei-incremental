@@ -1,0 +1,49 @@
+class_name GameEnums
+extends RefCounted
+
+enum StatType {
+	CLICK_FILL,
+	BIRD_SPEED_MULT,
+	BIRD_FILL_MULT,
+	WILLPOWER_MULT,
+	CRIT_CHANCE,
+}
+
+enum BuildingEffectType {
+	FORWARD_POST,
+	PASSIVE_WILLPOWER,
+	CRIT_CHANCE,
+	CATAPULT,
+	ORCHARD,
+}
+
+enum TechEffectType {
+	GLOBAL_FILL_MULT,
+	CRIT_DAMAGE_BONUS,
+	BIRD_CARRY_MULT,
+	BOSS_ESSENCE_MULT,
+	BUILDING_POWER_MULT,
+}
+
+enum RelicEffectType {
+	CLICK_COMBO,
+	BIRD_DIVERSITY,
+	BUILDING_SYNERGY,
+	BOSS_SLAYER,
+	CRIT_CDR,
+	THUNDER_STRIKE,
+}
+
+enum SegmentPhase {
+	DEEP_SEA,
+	SHOAL,
+	REEF,
+	OASIS,
+}
+
+enum BirdState {
+	FLY_TO_MOUNTAIN,
+	PICK_STONE,
+	FLY_TO_SEA,
+	DROP_STONE,
+}

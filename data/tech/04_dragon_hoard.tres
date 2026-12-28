@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechNodeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/tech_node_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/icon_sea_essence.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"dragon_hoard"
+display_name = "龙宫秘宝"
+description = "击退东海守关 Boss 与沧海轮回获得的海魂晶 +50%/级。"
+icon_texture = ExtResource("2_tex")
+effect_type = 3
+value_per_level = 0.5
+base_essence_cost = 8
+cost_growth_rate = 2.0
+max_level = 5
+requires_id = &"jingwei_resolve"
+sort_order = 4

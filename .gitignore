@@ -1,0 +1,5 @@
+.godot/
+build/
+tools/web_templates/
+.DS_Store
+*.log

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/building_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings/bld_post.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"fajiu_post"
+display_name = "发鸠驿站"
+description = "在绿洲上建起采石驿站，鸟群可就近补给，大幅缩短往返飞行距离。"
+sprite_texture = ExtResource("2_tex")
+effect_type = 0
+effect_value = 1.0
+base_cost = 65.0
+cost_growth_rate = 1.8
+max_count = 8
+sort_order = 1

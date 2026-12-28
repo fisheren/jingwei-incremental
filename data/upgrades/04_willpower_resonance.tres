@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/upgrade_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/icon_willpower_mult.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"willpower_resonance"
+display_name = "山海愿力"
+description = "每级提升每次投石获得的愿力 +30%。"
+icon_texture = ExtResource("2_tex")
+target_stat = 3
+value_per_level = 0.3
+is_multiplicative = true
+base_cost = 60.0
+cost_growth_rate = 1.65
+max_level = 10
+sort_order = 4

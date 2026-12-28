@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/relic_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/relics/relic_hundred_birds.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"hundred_birds"
+display_name = "百鸟朝凤图"
+archetype_tag = "群鸟流"
+description = "场上每拥有 1 种不同神鸟，全体神鸟填海量与愿力额外 +25%。"
+icon_texture = ExtResource("2_tex")
+effect_type = 1
+effect_value = 0.25
+sort_order = 2

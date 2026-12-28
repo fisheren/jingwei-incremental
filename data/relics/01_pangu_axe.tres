@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/relic_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/relics/relic_pangu_axe.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"pangu_axe"
+display_name = "盘古斧影"
+archetype_tag = "狂点流"
+description = "每手动点击 10 次触发一次「开天一击」，自动连落 6 颗强化陨石。"
+icon_texture = ExtResource("2_tex")
+effect_type = 0
+effect_value = 6.0
+sort_order = 1

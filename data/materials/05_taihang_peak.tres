@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/material_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/materials/mat_taihang_peak.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"taihang_peak"
+display_name = "太行神峰"
+description = "愚公移来的微缩神峰，一掷便可填平千丈怒涛。"
+sprite_texture = ExtResource("2_tex")
+base_fill_amount = 120.0
+willpower_per_fill = 3.0
+unlock_cost = 6500.0
+sort_order = 5

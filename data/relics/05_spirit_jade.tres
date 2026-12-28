@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/relic_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/relics/relic_spirit_jade.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"spirit_jade"
+display_name = "聚灵玉佩"
+archetype_tag = "暴击冷却流"
+description = "全局暴击率 +18%，且每次暴击缩短所有主动神通冷却 1.0 秒。"
+icon_texture = ExtResource("2_tex")
+effect_type = 4
+effect_value = 0.18
+sort_order = 5

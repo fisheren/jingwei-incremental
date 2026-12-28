@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechNodeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/tech_node_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings/bld_grove.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"nuwa_blessing"
+display_name = "女娲余韵"
+description = "绿洲灵木林场与祈愿神祠的产出和效果 +60%/级。"
+icon_texture = ExtResource("2_tex")
+effect_type = 4
+value_per_level = 0.6
+base_essence_cost = 8
+cost_growth_rate = 2.0
+max_level = 5
+requires_id = &"yugong_legacy"
+sort_order = 5

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/building_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings/bld_shrine.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"wish_shrine"
+display_name = "祈愿神祠"
+description = "香火鼎盛，每座神祠提升全体投石暴击率 +8%（暴击造成 2.5 倍效果）。"
+sprite_texture = ExtResource("2_tex")
+effect_type = 2
+effect_value = 0.08
+base_cost = 120.0
+cost_growth_rate = 1.7
+max_count = 8
+sort_order = 3

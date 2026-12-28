@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/material_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/materials/mat_five_color_stone.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"five_color_stone"
+display_name = "五色灵石"
+description = "蕴含补天遗韵的五彩神石，填海与愿力产出惊人。"
+sprite_texture = ExtResource("2_tex")
+base_fill_amount = 40.0
+willpower_per_fill = 2.2
+unlock_cost = 1400.0
+sort_order = 4

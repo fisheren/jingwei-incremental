@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/building_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings/bld_grove.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"spirit_grove"
+display_name = "灵木林场"
+description = "绿洲生机盎然，每座林场每秒自动汇聚 +6 愿力。"
+sprite_texture = ExtResource("2_tex")
+effect_type = 1
+effect_value = 6.0
+base_cost = 80.0
+cost_growth_rate = 1.55
+max_count = 10
+sort_order = 2

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BuildingData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/building_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/buildings/bld_orchard.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"spirit_orchard"
+display_name = "灵木果园"
+description = "树冠定期结出金灵果，鼠标划过即可一键采摘！与「祈愿神祠」相邻时灵果收益翻倍。"
+sprite_texture = ExtResource("2_tex")
+anim_hframes = 1
+effect_type = 4
+effect_value = 22.0
+base_cost = 150.0
+cost_growth_rate = 1.6
+max_count = 8
+sort_order = 5

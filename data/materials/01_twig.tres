@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/material_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/materials/mat_twig.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"twig"
+display_name = "西山枯枝"
+description = "发鸠山随处可见的干枯木枝，轻便易衔。"
+sprite_texture = ExtResource("2_tex")
+base_fill_amount = 2.0
+willpower_per_fill = 1.0
+unlock_cost = 0.0
+sort_order = 1

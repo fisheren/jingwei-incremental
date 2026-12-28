@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/relic_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/relics/relic_thunder_chisel.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"thunder_chisel"
+display_name = "雷公凿"
+archetype_tag = "雷霆流"
+description = "每次投石有 25% 几率引动天雷劈海，额外造成 3 倍填海与愿力。"
+icon_texture = ExtResource("2_tex")
+effect_type = 5
+effect_value = 3.0
+sort_order = 6

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/material_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/materials/mat_pebble.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"pebble"
+display_name = "溪涧鹅卵石"
+description = "沉实圆润的溪石，填海效率大幅提升。"
+sprite_texture = ExtResource("2_tex")
+base_fill_amount = 5.0
+willpower_per_fill = 1.2
+unlock_cost = 45.0
+sort_order = 2

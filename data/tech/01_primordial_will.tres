@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechNodeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://data/schemas/tech_node_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/icon_click_power.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"primordial_will"
+display_name = "太古神力"
+description = "永久提升全局填海效率 +50%/级（轮回保留）。"
+icon_texture = ExtResource("2_tex")
+effect_type = 0
+value_per_level = 0.5
+base_essence_cost = 2
+cost_growth_rate = 1.8
+max_level = 8
+requires_id = &""
+sort_order = 1
